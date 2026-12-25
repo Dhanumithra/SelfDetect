@@ -1,0 +1,38 @@
+[
+ {
+  "name": "AI-style essay",
+  "label": "ai",
+  "domain": "general",
+  "text": "In today's digital world, technology plays a crucial role in modern education. Furthermore, it is important to note that digital tools enhance student engagement significantly. Moreover, teachers can leverage these platforms to deliver personalized learning experiences. Additionally, students benefit from immediate feedback and accessible learning resources. Consequently, schools are increasingly adopting technology to improve academic outcomes. In conclusion, technology not only supports learning but also fosters collaboration among students."
+ },
+ {
+  "name": "AI-style marketing",
+  "label": "ai",
+  "domain": "blog",
+  "text": "Our platform offers a seamless solution for teams of every size. It is important to note that collaboration plays a vital role in success. Furthermore, our tools empower users to streamline their daily workflows. Moreover, the dashboard provides valuable insights into overall team performance. Additionally, integrations ensure that data flows smoothly across every department. Ultimately, businesses can leverage these features to foster sustainable long-term growth."
+ },
+ {
+  "name": "Human-style anecdote",
+  "label": "human",
+  "domain": "blog",
+  "text": "I burned the rice again. Third time this week, which is honestly impressive given that the cooker has one button. My flatmate Priya walked in, sniffed, and didn't say a word; she just opened the window and left. So tonight it's toast. I've decided the cooker is haunted, or possibly I am, because nobody else in this building seems to set off the smoke alarm while making the single most forgiving food on earth. Toast went fine. Mostly."
+ },
+ {
+  "name": "Human-style field note",
+  "label": "human",
+  "domain": "general",
+  "text": "We drove out at six. The bridge was shut, so Ravi took the quarry road, which added forty minutes and one flat tyre. Worth it? Barely. By the time we reached the tank the storks had gone and only a lone heron stood in the mud, looking as annoyed as I felt. I counted anyway: 1 heron, 14 egrets, a kingfisher that wouldn't sit still. Next week we leave at five, flat tyre or not."
+ },
+ {
+  "name": "Formal academic (human-style)",
+  "label": "human",
+  "domain": "academic",
+  "text": "The present study examines whether irrigation frequency affects root depth in two millet varieties. Plots were sown in June 2023 and sampled at three intervals. Root depth differed between treatments at the second interval, although the difference had narrowed by harvest. We are cautious in interpreting this result: the site has uneven drainage, and only twelve plots were available. A larger trial across several seasons would be needed before any recommendation could be made to growers."
+ },
+ {
+  "name": "Short snippet",
+  "label": "human",
+  "domain": "general",
+  "text": "Running late, sorry! Start without me and I'll catch up after lunch."
+ }
+]
